@@ -1,6 +1,6 @@
 # NELCHINA CARIBOU WINTER HOTSPOT ANALYSIS
 
-[HotspotAnalysis.pdf](https://github.com/user-attachments/files/35641611/HotspotAnalysis.pdf)
+<img width="3300" height="2550" alt="HotspotAnalysis" src="https://github.com/user-attachments/assets/2688e05d-2935-4451-bfbf-55b3cb6403fb" />
 
 # Overview
 This project automates caribou winter concentrations using ArcPy and Getis-Ord Gi* hotspot analysis.
