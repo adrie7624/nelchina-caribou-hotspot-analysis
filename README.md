@@ -58,7 +58,7 @@ The primary hotspot analysis remains the core research question, while the autom
       - Applies user-defined patch-size threshold
       - Reports qualifying habitat patches by vegetation class
 
-# RESULTS
+# SPATIAL ANALYSIS RESULTS
   - Hotspot Analysis (Getis-Ord Gi*) Map
     <img width="3300" height="2550" alt="HotspotAnalysis" src="https://github.com/user-attachments/assets/720fb229-c357-49ed-b12f-031abc579fd8" />
 
