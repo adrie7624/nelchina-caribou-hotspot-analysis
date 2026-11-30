@@ -30,7 +30,7 @@ The primary hotspot analysis remains the core research question, while the autom
  - Hippard_CaribouAutomation_GitHub_COPY.ipynb
     - ArcPy automation workflow implementing hotspot, fire-history, and vegetation analyses.
  - README.md
-    - Repository Overview, Project Description, and Workflow Documentation.
+    - Repository Overview, Project Description, Workflow Documentation, and Maps of Results.
 
 # METHODS
   - ArcGIS Pro
@@ -57,6 +57,16 @@ The primary hotspot analysis remains the core research question, while the autom
       - Evaluates habitat occurrence within hotspot areas
       - Applies user-defined patch-size threshold
       - Reports qualifying habitat patches by vegetation class
+
+# RESULTS
+  - Hotspot Analysis (Getis-Ord Gi*) Map
+    <img width="3300" height="2550" alt="HotspotAnalysis" src="https://github.com/user-attachments/assets/720fb229-c357-49ed-b12f-031abc579fd8" />
+
+  - Winter Range Hotspots & Wildfire History Map
+    <img width="3300" height="2550" alt="WinterRangeHotspots_and_WildfireHistory" src="https://github.com/user-attachments/assets/fb77e105-cf2f-4eb3-8dae-61684505ec23" />
+
+  - Winter Range Hotspots & Spruce-Lichen Habitat Map
+    <img width="3300" height="2550" alt="WinterRangeHotspots_and_SpruceLichenHabitat" src="https://github.com/user-attachments/assets/365af918-07fb-4912-837d-198298065f0f" />
 
 # SKILLS DEMONSTRATED
   - GIS Automation
