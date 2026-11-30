@@ -44,6 +44,18 @@ The primary hotspot analysis remains the core research question, while the autom
   - Burn Acreage
   - Habitat Patch-Size Threshold
 
+# LOOPS & CONDITIONALS
+  - Fire Analysis
+      - Iterates through individual fire years
+      - Evaluates hotspot overlap with fire perimeters
+      - Applies user-defined burned-acreage threshold
+      - Reports qualifying fire polygons by year
+  - Vegetation Analysis
+      - Iterates through vegetation classes
+      - Evaluates habitat occurrence within hotspot areas
+      - Applies user-defined patch-size threshold
+      - Reports qualifying habitat patches by vegetation class
+
 # SKILLS DEMONSTRATED
   - GIS Automation
   - Python Scripting
