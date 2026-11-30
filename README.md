@@ -23,12 +23,12 @@ The automation developed in this repository expands that analysis through progra
 The primary hotspot analysis remains the core research question, while the automated workflow provides additional tools for investigating potential habitat and disturbance relationships.
 
 # REPOSITORY CONTENTS
-Hippard_AutomationReport.pdf
-  - Complete project report including Abstract, Introduction, Datasets, Methods, Results, Discussion, and Conclusion.
-Hippard_CaribouAutomation_GitHub_COPY.ipynb
-  - ArcPy automation workflow implementing hotspot, fire-history, and vegetation analyses.
-README.md
-  - Repository Overview, Project Description, and Workflow Documentation.
+ - Hippard_AutomationReport.pdf
+    - Complete project report including Abstract, Introduction, Datasets, Methods, Results, Discussion, and Conclusion.
+ - Hippard_CaribouAutomation_GitHub_COPY.ipynb
+    - ArcPy automation workflow implementing hotspot, fire-history, and vegetation analyses.
+ - README.md
+    - Repository Overview, Project Description, and Workflow Documentation.
 
 # METHODS
   - ArcGIS Pro
