@@ -77,16 +77,21 @@ The primary hotspot analysis remains the core research question, while the autom
 
 # Data Sources
 GPS Collar Data provided by
+
 Caribou GPS data Nelchina Herd AK 1999-2002
+
 Joly, K., B. W. Dale, W. B. Collins, and L. G. Adams. 2003. Winter habitat use by female caribou in relation to wildland fire in interior Alaska. Canadian Journal of Zoology 81 (7): 1192-1201. DOI: 10.1139/z03-109.
 
 Historic Fire Perimeters provided by
+
 Alaska Fire Service. 2024. Alaska Large Fire Database – Historic Fire Perimeters. <https://experience.arcgis.com/experience/55cfb97f8a9b4305bb95b02ac318bddf>. Accessed 9/26/2026.
 
 LANDFIRE EVT: Spruce-Lichen Distribution
+
 LANDFIRE Program. 2020. Existing Vegetation Type (EVT), Version 1.4.0. <https://landfire.gov/data/FullExtentDownloads>. Accessed 9/26/2026.
 
 MTBS: Fire Pressure & Burn Severity
+
 MTBS Project. 2024. Monitoring Trends in Burn Severity (Burn Severity Viewer). <https://burnseverity.cr.usgs.gov/viewer/>. Accessed 9/26/2026.
 
 # NOTES
