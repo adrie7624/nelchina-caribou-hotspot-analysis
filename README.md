@@ -94,5 +94,12 @@ MTBS: Fire Pressure & Burn Severity provided by:
 
 MTBS Project. 2024. Monitoring Trends in Burn Severity (Burn Severity Viewer). <https://burnseverity.cr.usgs.gov/viewer/>. Accessed 9/26/2026.
 
+# Author
+Adrie Hippard
+
+M.S. Geography & Environmental Sustainability (Geospatial Technologies) 
+
+University of Oklahoma
+
 # NOTES
 Input datasets are not included due to size and data-distribution limitations.
