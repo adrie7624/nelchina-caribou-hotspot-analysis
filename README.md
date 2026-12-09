@@ -10,6 +10,18 @@ The workflow evaluates relationships among:
   - Wildfire History
   - Spruce-Lichen Habitat Availability
 
+# Portfolio Note
+This repository represents one project within a broader GIS and ArcPy portfolio.
+
+Additional projects include:
+  - Moose Home Range Analysis
+  - Black Bear Habitat Suitability Modeling
+  - Black Bear Corridor Connectivity Analysis
+  - Blue Whale & Fin Whale Vessel Conflict Assessment
+  - Terrain-Based Vineyard Heat & Water Stress Risk Modeling
+
+View the complete portfolio on my GitHub profile: https://github.com/adrie7624 
+
 # Relationship to the StoryMap
 This project builds on the winter caribou hotspot analysis presented in the corresponding StoryMap by automating the workflow and expanding upon the original research question through additional exploratory analyses.
 
